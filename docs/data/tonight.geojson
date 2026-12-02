@@ -16,11 +16,11 @@
         "area": "Angeles National Forest",
         "elevation_m": 1696.4,
         "dark": 0.707,
-        "score": 11,
-        "cloud": 78,
-        "humidity": 95,
+        "score": 21,
+        "cloud": 58,
+        "humidity": 88,
         "moon_illum": 29,
-        "updated": "2026-12-02T16:51:33+00:00"
+        "updated": "2026-12-02T19:41:52+00:00"
       }
     },
     {
@@ -38,11 +38,11 @@
         "area": "Angeles National Forest",
         "elevation_m": 2595.4,
         "dark": 0.762,
-        "score": 42,
-        "cloud": 31,
-        "humidity": 59,
+        "score": 39,
+        "cloud": 36,
+        "humidity": 58,
         "moon_illum": 29,
-        "updated": "2026-12-02T16:51:33+00:00"
+        "updated": "2026-12-02T19:41:52+00:00"
       }
     },
     {
@@ -60,11 +60,11 @@
         "area": "Angeles National Forest",
         "elevation_m": 2093.3,
         "dark": 0.772,
-        "score": 38,
+        "score": 39,
         "cloud": 34,
-        "humidity": 70,
+        "humidity": 67,
         "moon_illum": 29,
-        "updated": "2026-12-02T16:51:33+00:00"
+        "updated": "2026-12-02T19:41:52+00:00"
       }
     },
     {
@@ -82,11 +82,11 @@
         "area": "Mt. Baldy",
         "elevation_m": 1362.4,
         "dark": 0.65,
-        "score": 26,
-        "cloud": 44,
-        "humidity": 85,
+        "score": 24,
+        "cloud": 49,
+        "humidity": 81,
         "moon_illum": 29,
-        "updated": "2026-12-02T16:51:33+00:00"
+        "updated": "2026-12-02T19:41:52+00:00"
       }
     },
     {
@@ -104,11 +104,11 @@
         "area": "Antelope Valley",
         "elevation_m": 1397.0,
         "dark": 0.782,
-        "score": 41,
-        "cloud": 34,
-        "humidity": 61,
+        "score": 39,
+        "cloud": 36,
+        "humidity": 62,
         "moon_illum": 29,
-        "updated": "2026-12-02T16:51:33+00:00"
+        "updated": "2026-12-02T19:41:52+00:00"
       }
     },
     {
@@ -126,11 +126,11 @@
         "area": "Santa Monica Mountains",
         "elevation_m": 776.9,
         "dark": 0.686,
-        "score": 30,
-        "cloud": 40,
-        "humidity": 87,
+        "score": 28,
+        "cloud": 43,
+        "humidity": 88,
         "moon_illum": 29,
-        "updated": "2026-12-02T16:51:33+00:00"
+        "updated": "2026-12-02T19:41:52+00:00"
       }
     },
     {
@@ -148,11 +148,11 @@
         "area": "Los Padres National Forest",
         "elevation_m": 2671.8,
         "dark": 0.947,
-        "score": 27,
-        "cloud": 67,
-        "humidity": 35,
+        "score": 33,
+        "cloud": 58,
+        "humidity": 39,
         "moon_illum": 29,
-        "updated": "2026-12-02T16:51:33+00:00"
+        "updated": "2026-12-02T19:41:52+00:00"
       }
     },
     {
@@ -172,9 +172,9 @@
         "dark": 0.974,
         "score": 0,
         "cloud": 100,
-        "humidity": 96,
+        "humidity": 100,
         "moon_illum": 29,
-        "updated": "2026-12-02T16:51:33+00:00"
+        "updated": "2026-12-02T19:41:52+00:00"
       }
     },
     {
@@ -192,11 +192,11 @@
         "area": "Carrizo Plain National Monument",
         "elevation_m": 800.3,
         "dark": 0.913,
-        "score": 2,
-        "cloud": 96,
-        "humidity": 90,
+        "score": 21,
+        "cloud": 68,
+        "humidity": 86,
         "moon_illum": 29,
-        "updated": "2026-12-02T16:51:33+00:00"
+        "updated": "2026-12-02T19:41:52+00:00"
       }
     },
     {
@@ -214,11 +214,11 @@
         "area": "Antelope Valley",
         "elevation_m": 786.3,
         "dark": 0.844,
-        "score": 39,
-        "cloud": 38,
-        "humidity": 78,
+        "score": 40,
+        "cloud": 36,
+        "humidity": 77,
         "moon_illum": 29,
-        "updated": "2026-12-02T16:51:33+00:00"
+        "updated": "2026-12-02T19:41:52+00:00"
       }
     },
     {
@@ -236,11 +236,11 @@
         "area": "San Jacinto Mountains",
         "elevation_m": 1837.5,
         "dark": 0.843,
-        "score": 19,
-        "cloud": 68,
-        "humidity": 92,
+        "score": 5,
+        "cloud": 91,
+        "humidity": 94,
         "moon_illum": 29,
-        "updated": "2026-12-02T16:51:33+00:00"
+        "updated": "2026-12-02T19:41:52+00:00"
       }
     },
     {
@@ -258,11 +258,11 @@
         "area": "Palomar Mountain",
         "elevation_m": 1365.1,
         "dark": 0.875,
-        "score": 15,
-        "cloud": 75,
-        "humidity": 94,
+        "score": 4,
+        "cloud": 94,
+        "humidity": 97,
         "moon_illum": 29,
-        "updated": "2026-12-02T16:51:33+00:00"
+        "updated": "2026-12-02T19:41:52+00:00"
       }
     },
     {
@@ -280,11 +280,11 @@
         "area": "Cuyamaca Rancho State Park",
         "elevation_m": 1376.5,
         "dark": 0.933,
-        "score": 16,
-        "cloud": 76,
-        "humidity": 96,
+        "score": 21,
+        "cloud": 67,
+        "humidity": 94,
         "moon_illum": 29,
-        "updated": "2026-12-02T16:51:33+00:00"
+        "updated": "2026-12-02T19:41:52+00:00"
       }
     },
     {
@@ -306,7 +306,7 @@
         "cloud": 100,
         "humidity": 99,
         "moon_illum": 29,
-        "updated": "2026-12-02T16:51:33+00:00"
+        "updated": "2026-12-02T19:41:52+00:00"
       }
     },
     {
@@ -324,11 +324,11 @@
         "area": "Los Padres National Forest",
         "elevation_m": 2079.6,
         "dark": 0.945,
-        "score": 27,
-        "cloud": 67,
-        "humidity": 35,
+        "score": 31,
+        "cloud": 62,
+        "humidity": 33,
         "moon_illum": 29,
-        "updated": "2026-12-02T16:51:33+00:00"
+        "updated": "2026-12-02T19:41:52+00:00"
       }
     },
     {
@@ -346,11 +346,11 @@
         "area": "Joshua Tree National Park",
         "elevation_m": 1566.4,
         "dark": 0.892,
-        "score": 65,
-        "cloud": 0,
+        "score": 58,
+        "cloud": 12,
         "humidity": 78,
         "moon_illum": 29,
-        "updated": "2026-12-02T16:51:33+00:00"
+        "updated": "2026-12-02T19:41:52+00:00"
       }
     },
     {
@@ -368,11 +368,11 @@
         "area": "Joshua Tree National Park",
         "elevation_m": 1284.8,
         "dark": 0.929,
-        "score": 70,
-        "cloud": 0,
+        "score": 59,
+        "cloud": 15,
         "humidity": 73,
         "moon_illum": 29,
-        "updated": "2026-12-02T16:51:33+00:00"
+        "updated": "2026-12-02T19:41:52+00:00"
       }
     },
     {
@@ -390,11 +390,11 @@
         "area": "Joshua Tree National Park",
         "elevation_m": 1371.2,
         "dark": 0.946,
-        "score": 70,
-        "cloud": 0,
+        "score": 60,
+        "cloud": 15,
         "humidity": 77,
         "moon_illum": 29,
-        "updated": "2026-12-02T16:51:33+00:00"
+        "updated": "2026-12-02T19:41:52+00:00"
       }
     },
     {
@@ -412,11 +412,11 @@
         "area": "Joshua Tree National Park",
         "elevation_m": 938.2,
         "dark": 0.968,
-        "score": 73,
-        "cloud": 0,
-        "humidity": 74,
+        "score": 69,
+        "cloud": 4,
+        "humidity": 76,
         "moon_illum": 29,
-        "updated": "2026-12-02T16:51:33+00:00"
+        "updated": "2026-12-02T19:41:52+00:00"
       }
     },
     {
@@ -434,11 +434,11 @@
         "area": "Anza-Borrego Desert State Park",
         "elevation_m": 409.5,
         "dark": 0.953,
-        "score": 73,
-        "cloud": 2,
-        "humidity": 63,
+        "score": 72,
+        "cloud": 3,
+        "humidity": 62,
         "moon_illum": 29,
-        "updated": "2026-12-02T16:51:33+00:00"
+        "updated": "2026-12-02T19:41:52+00:00"
       }
     },
     {
@@ -456,11 +456,11 @@
         "area": "Anza-Borrego Desert State Park",
         "elevation_m": 234.9,
         "dark": 0.934,
-        "score": 71,
-        "cloud": 0,
-        "humidity": 71,
+        "score": 70,
+        "cloud": 2,
+        "humidity": 67,
         "moon_illum": 29,
-        "updated": "2026-12-02T16:51:33+00:00"
+        "updated": "2026-12-02T19:41:52+00:00"
       }
     },
     {
@@ -478,11 +478,11 @@
         "area": "Borrego Springs",
         "elevation_m": 774.9,
         "dark": 0.961,
-        "score": 65,
-        "cloud": 7,
-        "humidity": 82,
+        "score": 68,
+        "cloud": 4,
+        "humidity": 79,
         "moon_illum": 29,
-        "updated": "2026-12-02T16:51:33+00:00"
+        "updated": "2026-12-02T19:41:52+00:00"
       }
     },
     {
@@ -500,11 +500,11 @@
         "area": "Mojave Desert",
         "elevation_m": 819.2,
         "dark": 0.828,
-        "score": 29,
-        "cloud": 51,
-        "humidity": 86,
+        "score": 30,
+        "cloud": 50,
+        "humidity": 80,
         "moon_illum": 29,
-        "updated": "2026-12-02T16:51:33+00:00"
+        "updated": "2026-12-02T19:41:52+00:00"
       }
     }
   ]
