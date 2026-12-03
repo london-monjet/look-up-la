@@ -20,7 +20,7 @@
         "cloud": 86,
         "humidity": 96,
         "moon_illum": 20,
-        "updated": "2026-12-03T11:12:52+00:00"
+        "updated": "2026-12-03T13:46:37+00:00"
       }
     },
     {
@@ -42,7 +42,7 @@
         "cloud": 95,
         "humidity": 100,
         "moon_illum": 20,
-        "updated": "2026-12-03T11:12:52+00:00"
+        "updated": "2026-12-03T13:46:37+00:00"
       }
     },
     {
@@ -64,7 +64,7 @@
         "cloud": 81,
         "humidity": 96,
         "moon_illum": 20,
-        "updated": "2026-12-03T11:12:52+00:00"
+        "updated": "2026-12-03T13:46:37+00:00"
       }
     },
     {
@@ -84,9 +84,9 @@
         "dark": 0.65,
         "score": 0,
         "cloud": 100,
-        "humidity": 95,
+        "humidity": 96,
         "moon_illum": 20,
-        "updated": "2026-12-03T11:12:52+00:00"
+        "updated": "2026-12-03T13:46:37+00:00"
       }
     },
     {
@@ -106,9 +106,9 @@
         "dark": 0.782,
         "score": 0,
         "cloud": 100,
-        "humidity": 96,
+        "humidity": 97,
         "moon_illum": 20,
-        "updated": "2026-12-03T11:12:52+00:00"
+        "updated": "2026-12-03T13:46:37+00:00"
       }
     },
     {
@@ -126,11 +126,11 @@
         "area": "Santa Monica Mountains",
         "elevation_m": 776.9,
         "dark": 0.686,
-        "score": 17,
-        "cloud": 67,
+        "score": 26,
+        "cloud": 51,
         "humidity": 80,
         "moon_illum": 20,
-        "updated": "2026-12-03T11:12:52+00:00"
+        "updated": "2026-12-03T13:46:37+00:00"
       }
     },
     {
@@ -152,7 +152,7 @@
         "cloud": 80,
         "humidity": 94,
         "moon_illum": 20,
-        "updated": "2026-12-03T11:12:52+00:00"
+        "updated": "2026-12-03T13:46:37+00:00"
       }
     },
     {
@@ -172,9 +172,9 @@
         "dark": 0.974,
         "score": 58,
         "cloud": 20,
-        "humidity": 86,
+        "humidity": 85,
         "moon_illum": 20,
-        "updated": "2026-12-03T11:12:52+00:00"
+        "updated": "2026-12-03T13:46:37+00:00"
       }
     },
     {
@@ -194,9 +194,9 @@
         "dark": 0.913,
         "score": 29,
         "cloud": 58,
-        "humidity": 83,
+        "humidity": 82,
         "moon_illum": 20,
-        "updated": "2026-12-03T11:12:52+00:00"
+        "updated": "2026-12-03T13:46:37+00:00"
       }
     },
     {
@@ -218,7 +218,7 @@
         "cloud": 100,
         "humidity": 85,
         "moon_illum": 20,
-        "updated": "2026-12-03T11:12:52+00:00"
+        "updated": "2026-12-03T13:46:37+00:00"
       }
     },
     {
@@ -240,7 +240,7 @@
         "cloud": 100,
         "humidity": 100,
         "moon_illum": 20,
-        "updated": "2026-12-03T11:12:52+00:00"
+        "updated": "2026-12-03T13:46:37+00:00"
       }
     },
     {
@@ -262,7 +262,7 @@
         "cloud": 100,
         "humidity": 100,
         "moon_illum": 20,
-        "updated": "2026-12-03T11:12:52+00:00"
+        "updated": "2026-12-03T13:46:37+00:00"
       }
     },
     {
@@ -282,9 +282,9 @@
         "dark": 0.933,
         "score": 0,
         "cloud": 100,
-        "humidity": 99,
+        "humidity": 98,
         "moon_illum": 20,
-        "updated": "2026-12-03T11:12:52+00:00"
+        "updated": "2026-12-03T13:46:37+00:00"
       }
     },
     {
@@ -306,7 +306,7 @@
         "cloud": 100,
         "humidity": 100,
         "moon_illum": 20,
-        "updated": "2026-12-03T11:12:52+00:00"
+        "updated": "2026-12-03T13:46:37+00:00"
       }
     },
     {
@@ -328,7 +328,7 @@
         "cloud": 100,
         "humidity": 98,
         "moon_illum": 20,
-        "updated": "2026-12-03T11:12:52+00:00"
+        "updated": "2026-12-03T13:46:37+00:00"
       }
     },
     {
@@ -348,9 +348,9 @@
         "dark": 0.892,
         "score": 0,
         "cloud": 100,
-        "humidity": 95,
+        "humidity": 97,
         "moon_illum": 20,
-        "updated": "2026-12-03T11:12:52+00:00"
+        "updated": "2026-12-03T13:46:37+00:00"
       }
     },
     {
@@ -370,9 +370,9 @@
         "dark": 0.929,
         "score": 8,
         "cloud": 89,
-        "humidity": 87,
+        "humidity": 88,
         "moon_illum": 20,
-        "updated": "2026-12-03T11:12:52+00:00"
+        "updated": "2026-12-03T13:46:37+00:00"
       }
     },
     {
@@ -392,9 +392,9 @@
         "dark": 0.946,
         "score": 19,
         "cloud": 73,
-        "humidity": 88,
+        "humidity": 89,
         "moon_illum": 20,
-        "updated": "2026-12-03T11:12:52+00:00"
+        "updated": "2026-12-03T13:46:37+00:00"
       }
     },
     {
@@ -414,9 +414,9 @@
         "dark": 0.968,
         "score": 17,
         "cloud": 78,
-        "humidity": 79,
+        "humidity": 80,
         "moon_illum": 20,
-        "updated": "2026-12-03T11:12:52+00:00"
+        "updated": "2026-12-03T13:46:37+00:00"
       }
     },
     {
@@ -436,9 +436,9 @@
         "dark": 0.953,
         "score": 0,
         "cloud": 100,
-        "humidity": 62,
+        "humidity": 63,
         "moon_illum": 20,
-        "updated": "2026-12-03T11:12:52+00:00"
+        "updated": "2026-12-03T13:46:37+00:00"
       }
     },
     {
@@ -460,7 +460,7 @@
         "cloud": 94,
         "humidity": 60,
         "moon_illum": 20,
-        "updated": "2026-12-03T11:12:52+00:00"
+        "updated": "2026-12-03T13:46:37+00:00"
       }
     },
     {
@@ -480,9 +480,9 @@
         "dark": 0.961,
         "score": 0,
         "cloud": 100,
-        "humidity": 82,
+        "humidity": 80,
         "moon_illum": 20,
-        "updated": "2026-12-03T11:12:52+00:00"
+        "updated": "2026-12-03T13:46:37+00:00"
       }
     },
     {
@@ -500,11 +500,11 @@
         "area": "Mojave Desert",
         "elevation_m": 819.2,
         "dark": 0.828,
-        "score": 51,
-        "cloud": 18,
+        "score": 61,
+        "cloud": 1,
         "humidity": 84,
         "moon_illum": 20,
-        "updated": "2026-12-03T11:12:52+00:00"
+        "updated": "2026-12-03T13:46:37+00:00"
       }
     }
   ]
