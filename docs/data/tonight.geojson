@@ -16,11 +16,11 @@
         "area": "Angeles National Forest",
         "elevation_m": 1696.4,
         "dark": 0.707,
-        "score": 45,
+        "score": 46,
         "cloud": 0,
-        "humidity": 15,
+        "humidity": 14,
         "moon_illum": 61,
-        "updated": "2026-12-17T17:44:54+00:00"
+        "updated": "2026-12-17T21:35:56+00:00"
       }
     },
     {
@@ -42,7 +42,7 @@
         "cloud": 0,
         "humidity": 17,
         "moon_illum": 61,
-        "updated": "2026-12-17T17:44:54+00:00"
+        "updated": "2026-12-17T21:35:56+00:00"
       }
     },
     {
@@ -64,7 +64,7 @@
         "cloud": 0,
         "humidity": 12,
         "moon_illum": 61,
-        "updated": "2026-12-17T17:44:54+00:00"
+        "updated": "2026-12-17T21:35:56+00:00"
       }
     },
     {
@@ -82,11 +82,11 @@
         "area": "Mt. Baldy",
         "elevation_m": 1362.4,
         "dark": 0.65,
-        "score": 42,
+        "score": 43,
         "cloud": 0,
-        "humidity": 10,
+        "humidity": 9,
         "moon_illum": 61,
-        "updated": "2026-12-17T17:44:54+00:00"
+        "updated": "2026-12-17T21:35:56+00:00"
       }
     },
     {
@@ -108,7 +108,7 @@
         "cloud": 0,
         "humidity": 10,
         "moon_illum": 61,
-        "updated": "2026-12-17T17:44:54+00:00"
+        "updated": "2026-12-17T21:35:56+00:00"
       }
     },
     {
@@ -128,9 +128,9 @@
         "dark": 0.686,
         "score": 44,
         "cloud": 0,
-        "humidity": 17,
+        "humidity": 14,
         "moon_illum": 61,
-        "updated": "2026-12-17T17:44:54+00:00"
+        "updated": "2026-12-17T21:35:56+00:00"
       }
     },
     {
@@ -152,7 +152,7 @@
         "cloud": 0,
         "humidity": 11,
         "moon_illum": 61,
-        "updated": "2026-12-17T17:44:54+00:00"
+        "updated": "2026-12-17T21:35:56+00:00"
       }
     },
     {
@@ -170,11 +170,11 @@
         "area": "Los Padres National Forest",
         "elevation_m": 1070.6,
         "dark": 0.974,
-        "score": 63,
+        "score": 64,
         "cloud": 0,
-        "humidity": 12,
+        "humidity": 10,
         "moon_illum": 61,
-        "updated": "2026-12-17T17:44:54+00:00"
+        "updated": "2026-12-17T21:35:56+00:00"
       }
     },
     {
@@ -192,11 +192,11 @@
         "area": "Carrizo Plain National Monument",
         "elevation_m": 800.3,
         "dark": 0.913,
-        "score": 52,
+        "score": 50,
         "cloud": 0,
-        "humidity": 50,
+        "humidity": 63,
         "moon_illum": 61,
-        "updated": "2026-12-17T17:44:54+00:00"
+        "updated": "2026-12-17T21:35:56+00:00"
       }
     },
     {
@@ -216,9 +216,9 @@
         "dark": 0.844,
         "score": 52,
         "cloud": 0,
-        "humidity": 28,
+        "humidity": 26,
         "moon_illum": 61,
-        "updated": "2026-12-17T17:44:54+00:00"
+        "updated": "2026-12-17T21:35:56+00:00"
       }
     },
     {
@@ -238,9 +238,9 @@
         "dark": 0.843,
         "score": 55,
         "cloud": 0,
-        "humidity": 9,
+        "humidity": 8,
         "moon_illum": 61,
-        "updated": "2026-12-17T17:44:54+00:00"
+        "updated": "2026-12-17T21:35:56+00:00"
       }
     },
     {
@@ -260,9 +260,9 @@
         "dark": 0.875,
         "score": 57,
         "cloud": 0,
-        "humidity": 14,
+        "humidity": 13,
         "moon_illum": 61,
-        "updated": "2026-12-17T17:44:54+00:00"
+        "updated": "2026-12-17T21:35:56+00:00"
       }
     },
     {
@@ -282,9 +282,9 @@
         "dark": 0.933,
         "score": 60,
         "cloud": 0,
-        "humidity": 18,
+        "humidity": 16,
         "moon_illum": 61,
-        "updated": "2026-12-17T17:44:54+00:00"
+        "updated": "2026-12-17T21:35:56+00:00"
       }
     },
     {
@@ -306,7 +306,7 @@
         "cloud": 0,
         "humidity": 15,
         "moon_illum": 61,
-        "updated": "2026-12-17T17:44:54+00:00"
+        "updated": "2026-12-17T21:35:56+00:00"
       }
     },
     {
@@ -328,7 +328,7 @@
         "cloud": 0,
         "humidity": 10,
         "moon_illum": 61,
-        "updated": "2026-12-17T17:44:54+00:00"
+        "updated": "2026-12-17T21:35:56+00:00"
       }
     },
     {
@@ -348,9 +348,9 @@
         "dark": 0.892,
         "score": 56,
         "cloud": 0,
-        "humidity": 24,
+        "humidity": 21,
         "moon_illum": 61,
-        "updated": "2026-12-17T17:44:54+00:00"
+        "updated": "2026-12-17T21:35:56+00:00"
       }
     },
     {
@@ -370,9 +370,9 @@
         "dark": 0.929,
         "score": 59,
         "cloud": 0,
-        "humidity": 21,
+        "humidity": 18,
         "moon_illum": 61,
-        "updated": "2026-12-17T17:44:54+00:00"
+        "updated": "2026-12-17T21:35:56+00:00"
       }
     },
     {
@@ -392,9 +392,9 @@
         "dark": 0.946,
         "score": 61,
         "cloud": 0,
-        "humidity": 15,
+        "humidity": 13,
         "moon_illum": 61,
-        "updated": "2026-12-17T17:44:54+00:00"
+        "updated": "2026-12-17T21:35:56+00:00"
       }
     },
     {
@@ -412,11 +412,11 @@
         "area": "Joshua Tree National Park",
         "elevation_m": 938.2,
         "dark": 0.968,
-        "score": 61,
+        "score": 62,
         "cloud": 0,
-        "humidity": 21,
+        "humidity": 19,
         "moon_illum": 61,
-        "updated": "2026-12-17T17:44:54+00:00"
+        "updated": "2026-12-17T21:35:56+00:00"
       }
     },
     {
@@ -438,7 +438,7 @@
         "cloud": 0,
         "humidity": 13,
         "moon_illum": 61,
-        "updated": "2026-12-17T17:44:54+00:00"
+        "updated": "2026-12-17T21:35:56+00:00"
       }
     },
     {
@@ -458,9 +458,9 @@
         "dark": 0.934,
         "score": 60,
         "cloud": 0,
-        "humidity": 15,
+        "humidity": 14,
         "moon_illum": 61,
-        "updated": "2026-12-17T17:44:54+00:00"
+        "updated": "2026-12-17T21:35:56+00:00"
       }
     },
     {
@@ -480,9 +480,9 @@
         "dark": 0.961,
         "score": 62,
         "cloud": 0,
-        "humidity": 14,
+        "humidity": 12,
         "moon_illum": 61,
-        "updated": "2026-12-17T17:44:54+00:00"
+        "updated": "2026-12-17T21:35:56+00:00"
       }
     },
     {
@@ -502,9 +502,9 @@
         "dark": 0.828,
         "score": 50,
         "cloud": 0,
-        "humidity": 35,
+        "humidity": 36,
         "moon_illum": 61,
-        "updated": "2026-12-17T17:44:54+00:00"
+        "updated": "2026-12-17T21:35:56+00:00"
       }
     }
   ]
