@@ -20,7 +20,7 @@
         "cloud": 0,
         "humidity": 26,
         "moon_illum": 71,
-        "updated": "2026-12-18T17:00:31+00:00"
+        "updated": "2026-12-18T21:24:08+00:00"
       }
     },
     {
@@ -38,11 +38,11 @@
         "area": "Angeles National Forest",
         "elevation_m": 2595.4,
         "dark": 0.762,
-        "score": 37,
+        "score": 36,
         "cloud": 0,
-        "humidity": 26,
+        "humidity": 30,
         "moon_illum": 71,
-        "updated": "2026-12-18T17:00:31+00:00"
+        "updated": "2026-12-18T21:24:08+00:00"
       }
     },
     {
@@ -62,9 +62,9 @@
         "dark": 0.772,
         "score": 38,
         "cloud": 0,
-        "humidity": 23,
+        "humidity": 24,
         "moon_illum": 71,
-        "updated": "2026-12-18T17:00:31+00:00"
+        "updated": "2026-12-18T21:24:08+00:00"
       }
     },
     {
@@ -82,11 +82,11 @@
         "area": "Mt. Baldy",
         "elevation_m": 1362.4,
         "dark": 0.65,
-        "score": 32,
+        "score": 33,
         "cloud": 0,
-        "humidity": 17,
+        "humidity": 14,
         "moon_illum": 71,
-        "updated": "2026-12-18T17:00:31+00:00"
+        "updated": "2026-12-18T21:24:08+00:00"
       }
     },
     {
@@ -108,7 +108,7 @@
         "cloud": 0,
         "humidity": 19,
         "moon_illum": 71,
-        "updated": "2026-12-18T17:00:31+00:00"
+        "updated": "2026-12-18T21:24:08+00:00"
       }
     },
     {
@@ -128,9 +128,9 @@
         "dark": 0.686,
         "score": 34,
         "cloud": 0,
-        "humidity": 16,
+        "humidity": 15,
         "moon_illum": 71,
-        "updated": "2026-12-18T17:00:31+00:00"
+        "updated": "2026-12-18T21:24:08+00:00"
       }
     },
     {
@@ -148,11 +148,11 @@
         "area": "Los Padres National Forest",
         "elevation_m": 2671.8,
         "dark": 0.947,
-        "score": 47,
-        "cloud": 0,
+        "score": 46,
+        "cloud": 1,
         "humidity": 20,
         "moon_illum": 71,
-        "updated": "2026-12-18T17:00:31+00:00"
+        "updated": "2026-12-18T21:24:08+00:00"
       }
     },
     {
@@ -170,11 +170,11 @@
         "area": "Los Padres National Forest",
         "elevation_m": 1070.6,
         "dark": 0.974,
-        "score": 49,
-        "cloud": 0,
-        "humidity": 12,
+        "score": 44,
+        "cloud": 10,
+        "humidity": 10,
         "moon_illum": 71,
-        "updated": "2026-12-18T17:00:31+00:00"
+        "updated": "2026-12-18T21:24:08+00:00"
       }
     },
     {
@@ -192,11 +192,11 @@
         "area": "Carrizo Plain National Monument",
         "elevation_m": 800.3,
         "dark": 0.913,
-        "score": 41,
-        "cloud": 6,
+        "score": 37,
+        "cloud": 14,
         "humidity": 31,
         "moon_illum": 71,
-        "updated": "2026-12-18T17:00:31+00:00"
+        "updated": "2026-12-18T21:24:08+00:00"
       }
     },
     {
@@ -216,9 +216,9 @@
         "dark": 0.844,
         "score": 40,
         "cloud": 0,
-        "humidity": 31,
+        "humidity": 29,
         "moon_illum": 71,
-        "updated": "2026-12-18T17:00:31+00:00"
+        "updated": "2026-12-18T21:24:08+00:00"
       }
     },
     {
@@ -238,9 +238,9 @@
         "dark": 0.843,
         "score": 42,
         "cloud": 0,
-        "humidity": 13,
+        "humidity": 14,
         "moon_illum": 71,
-        "updated": "2026-12-18T17:00:31+00:00"
+        "updated": "2026-12-18T21:24:08+00:00"
       }
     },
     {
@@ -260,9 +260,9 @@
         "dark": 0.875,
         "score": 44,
         "cloud": 0,
-        "humidity": 12,
+        "humidity": 11,
         "moon_illum": 71,
-        "updated": "2026-12-18T17:00:31+00:00"
+        "updated": "2026-12-18T21:24:08+00:00"
       }
     },
     {
@@ -280,11 +280,11 @@
         "area": "Cuyamaca Rancho State Park",
         "elevation_m": 1376.5,
         "dark": 0.933,
-        "score": 46,
+        "score": 47,
         "cloud": 0,
-        "humidity": 18,
+        "humidity": 15,
         "moon_illum": 71,
-        "updated": "2026-12-18T17:00:31+00:00"
+        "updated": "2026-12-18T21:24:08+00:00"
       }
     },
     {
@@ -304,9 +304,9 @@
         "dark": 0.951,
         "score": 47,
         "cloud": 0,
-        "humidity": 18,
+        "humidity": 16,
         "moon_illum": 71,
-        "updated": "2026-12-18T17:00:31+00:00"
+        "updated": "2026-12-18T21:24:08+00:00"
       }
     },
     {
@@ -324,11 +324,11 @@
         "area": "Los Padres National Forest",
         "elevation_m": 2079.6,
         "dark": 0.945,
-        "score": 47,
-        "cloud": 0,
+        "score": 45,
+        "cloud": 5,
         "humidity": 17,
         "moon_illum": 71,
-        "updated": "2026-12-18T17:00:31+00:00"
+        "updated": "2026-12-18T21:24:08+00:00"
       }
     },
     {
@@ -348,9 +348,9 @@
         "dark": 0.892,
         "score": 43,
         "cloud": 0,
-        "humidity": 28,
+        "humidity": 26,
         "moon_illum": 71,
-        "updated": "2026-12-18T17:00:31+00:00"
+        "updated": "2026-12-18T21:24:08+00:00"
       }
     },
     {
@@ -370,9 +370,9 @@
         "dark": 0.929,
         "score": 45,
         "cloud": 0,
-        "humidity": 26,
+        "humidity": 25,
         "moon_illum": 71,
-        "updated": "2026-12-18T17:00:31+00:00"
+        "updated": "2026-12-18T21:24:08+00:00"
       }
     },
     {
@@ -392,9 +392,9 @@
         "dark": 0.946,
         "score": 46,
         "cloud": 0,
-        "humidity": 23,
+        "humidity": 21,
         "moon_illum": 71,
-        "updated": "2026-12-18T17:00:31+00:00"
+        "updated": "2026-12-18T21:24:08+00:00"
       }
     },
     {
@@ -414,9 +414,9 @@
         "dark": 0.968,
         "score": 47,
         "cloud": 0,
-        "humidity": 23,
+        "humidity": 21,
         "moon_illum": 71,
-        "updated": "2026-12-18T17:00:31+00:00"
+        "updated": "2026-12-18T21:24:08+00:00"
       }
     },
     {
@@ -434,11 +434,11 @@
         "area": "Anza-Borrego Desert State Park",
         "elevation_m": 409.5,
         "dark": 0.953,
-        "score": 49,
+        "score": 48,
         "cloud": 0,
-        "humidity": 9,
+        "humidity": 10,
         "moon_illum": 71,
-        "updated": "2026-12-18T17:00:31+00:00"
+        "updated": "2026-12-18T21:24:08+00:00"
       }
     },
     {
@@ -458,9 +458,9 @@
         "dark": 0.934,
         "score": 47,
         "cloud": 0,
-        "humidity": 10,
+        "humidity": 12,
         "moon_illum": 71,
-        "updated": "2026-12-18T17:00:31+00:00"
+        "updated": "2026-12-18T21:24:08+00:00"
       }
     },
     {
@@ -480,9 +480,9 @@
         "dark": 0.961,
         "score": 49,
         "cloud": 0,
-        "humidity": 12,
+        "humidity": 11,
         "moon_illum": 71,
-        "updated": "2026-12-18T17:00:31+00:00"
+        "updated": "2026-12-18T21:24:08+00:00"
       }
     },
     {
@@ -502,9 +502,9 @@
         "dark": 0.828,
         "score": 40,
         "cloud": 0,
-        "humidity": 26,
+        "humidity": 24,
         "moon_illum": 71,
-        "updated": "2026-12-18T17:00:31+00:00"
+        "updated": "2026-12-18T21:24:08+00:00"
       }
     }
   ]
