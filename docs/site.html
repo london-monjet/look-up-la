@@ -3,12 +3,12 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Site | Dark Sky Finder</title>
+  <title>Site | Look Up LA</title>
   <link rel="stylesheet" href="css/style.css" />
 </head>
 <body>
   <header class="site-header">
-    <a class="brand" href="index.html">Dark Sky Finder</a>
+    <a class="brand" href="index.html">Look Up LA</a>
     <nav class="nav">
       <a href="index.html#map">Map</a>
       <a href="sites.html" aria-current="page">Sites</a>
@@ -39,7 +39,7 @@
     }
 
     function show(site) {
-      document.title = `${site.name} | Dark Sky Finder`;
+      document.title = `${site.name} | Look Up LA`;
       content.replaceChildren();
       const layout = el("div", "detail");
 
@@ -108,6 +108,7 @@
       fact(list, "Coordinates", `${site.lat.toFixed(4)}, ${site.lon.toFixed(4)}`);
       if (site.notes) fact(list, "Access notes", site.notes);
       right.append(list);
+      fact(list, "Site Website", site.website);
 
       const links = el("div", "links");
       const maps = el("a", "", "Open in Google Maps");
