@@ -1,8 +1,5 @@
-"""Scoring and time-window logic for tonight's stargazing score.
+"""Scoring and time-window logic for tonight's stargazing score."""
 
-Everything here is plain Python: no internet and no extra packages,
-so it is easy to test (see tests/test_scoring.py).
-"""
 from datetime import datetime, timedelta
 
 DARK_START_HOUR = 21  # the dark window starts at 9 pm local time
