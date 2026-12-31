@@ -18,9 +18,9 @@
         "dark": 0.707,
         "score": 0,
         "cloud": 100,
-        "humidity": 99,
+        "humidity": 98,
         "moon_illum": 45,
-        "updated": "2026-12-31T01:29:18+00:00"
+        "updated": "2026-12-31T09:56:29+00:00"
       }
     },
     {
@@ -42,7 +42,7 @@
         "cloud": 100,
         "humidity": 98,
         "moon_illum": 45,
-        "updated": "2026-12-31T01:29:18+00:00"
+        "updated": "2026-12-31T09:56:29+00:00"
       }
     },
     {
@@ -62,9 +62,9 @@
         "dark": 0.772,
         "score": 0,
         "cloud": 100,
-        "humidity": 99,
+        "humidity": 97,
         "moon_illum": 45,
-        "updated": "2026-12-31T01:29:18+00:00"
+        "updated": "2026-12-31T09:56:29+00:00"
       }
     },
     {
@@ -84,9 +84,9 @@
         "dark": 0.65,
         "score": 0,
         "cloud": 100,
-        "humidity": 99,
+        "humidity": 98,
         "moon_illum": 45,
-        "updated": "2026-12-31T01:29:18+00:00"
+        "updated": "2026-12-31T09:56:29+00:00"
       }
     },
     {
@@ -104,11 +104,11 @@
         "area": "Antelope Valley",
         "elevation_m": 1397.0,
         "dark": 0.782,
-        "score": 0,
-        "cloud": 100,
-        "humidity": 82,
+        "score": 8,
+        "cloud": 84,
+        "humidity": 83,
         "moon_illum": 45,
-        "updated": "2026-12-31T01:29:18+00:00"
+        "updated": "2026-12-31T09:56:29+00:00"
       }
     },
     {
@@ -130,7 +130,7 @@
         "cloud": 100,
         "humidity": 99,
         "moon_illum": 45,
-        "updated": "2026-12-31T01:29:18+00:00"
+        "updated": "2026-12-31T09:56:29+00:00"
       }
     },
     {
@@ -150,9 +150,9 @@
         "dark": 0.947,
         "score": 0,
         "cloud": 100,
-        "humidity": 99,
+        "humidity": 98,
         "moon_illum": 45,
-        "updated": "2026-12-31T01:29:18+00:00"
+        "updated": "2026-12-31T09:56:29+00:00"
       }
     },
     {
@@ -174,7 +174,7 @@
         "cloud": 100,
         "humidity": 100,
         "moon_illum": 45,
-        "updated": "2026-12-31T01:29:18+00:00"
+        "updated": "2026-12-31T09:56:29+00:00"
       }
     },
     {
@@ -193,10 +193,10 @@
         "elevation_m": 800.3,
         "dark": 0.913,
         "score": 0,
-        "cloud": 100,
-        "humidity": 88,
+        "cloud": 99,
+        "humidity": 81,
         "moon_illum": 45,
-        "updated": "2026-12-31T01:29:18+00:00"
+        "updated": "2026-12-31T09:56:29+00:00"
       }
     },
     {
@@ -216,9 +216,9 @@
         "dark": 0.844,
         "score": 0,
         "cloud": 100,
-        "humidity": 84,
+        "humidity": 70,
         "moon_illum": 45,
-        "updated": "2026-12-31T01:29:18+00:00"
+        "updated": "2026-12-31T09:56:29+00:00"
       }
     },
     {
@@ -238,9 +238,9 @@
         "dark": 0.843,
         "score": 0,
         "cloud": 100,
-        "humidity": 100,
+        "humidity": 99,
         "moon_illum": 45,
-        "updated": "2026-12-31T01:29:18+00:00"
+        "updated": "2026-12-31T09:56:29+00:00"
       }
     },
     {
@@ -260,9 +260,9 @@
         "dark": 0.875,
         "score": 0,
         "cloud": 100,
-        "humidity": 100,
+        "humidity": 99,
         "moon_illum": 45,
-        "updated": "2026-12-31T01:29:18+00:00"
+        "updated": "2026-12-31T09:56:29+00:00"
       }
     },
     {
@@ -282,9 +282,9 @@
         "dark": 0.933,
         "score": 0,
         "cloud": 100,
-        "humidity": 99,
+        "humidity": 97,
         "moon_illum": 45,
-        "updated": "2026-12-31T01:29:18+00:00"
+        "updated": "2026-12-31T09:56:29+00:00"
       }
     },
     {
@@ -304,9 +304,9 @@
         "dark": 0.951,
         "score": 0,
         "cloud": 100,
-        "humidity": 100,
+        "humidity": 99,
         "moon_illum": 45,
-        "updated": "2026-12-31T01:29:18+00:00"
+        "updated": "2026-12-31T09:56:29+00:00"
       }
     },
     {
@@ -324,11 +324,11 @@
         "area": "Los Padres National Forest",
         "elevation_m": 2079.6,
         "dark": 0.945,
-        "score": 6,
-        "cloud": 90,
-        "humidity": 98,
+        "score": 1,
+        "cloud": 98,
+        "humidity": 96,
         "moon_illum": 45,
-        "updated": "2026-12-31T01:29:18+00:00"
+        "updated": "2026-12-31T09:56:29+00:00"
       }
     },
     {
@@ -346,11 +346,11 @@
         "area": "Joshua Tree National Park",
         "elevation_m": 1566.4,
         "dark": 0.892,
-        "score": 10,
-        "cloud": 82,
-        "humidity": 93,
+        "score": 16,
+        "cloud": 72,
+        "humidity": 86,
         "moon_illum": 45,
-        "updated": "2026-12-31T01:29:18+00:00"
+        "updated": "2026-12-31T09:56:29+00:00"
       }
     },
     {
@@ -368,11 +368,11 @@
         "area": "Joshua Tree National Park",
         "elevation_m": 1284.8,
         "dark": 0.929,
-        "score": 0,
-        "cloud": 100,
-        "humidity": 86,
+        "score": 3,
+        "cloud": 96,
+        "humidity": 80,
         "moon_illum": 45,
-        "updated": "2026-12-31T01:29:18+00:00"
+        "updated": "2026-12-31T09:56:29+00:00"
       }
     },
     {
@@ -390,11 +390,11 @@
         "area": "Joshua Tree National Park",
         "elevation_m": 1371.2,
         "dark": 0.946,
-        "score": 0,
-        "cloud": 100,
-        "humidity": 84,
+        "score": 2,
+        "cloud": 98,
+        "humidity": 76,
         "moon_illum": 45,
-        "updated": "2026-12-31T01:29:18+00:00"
+        "updated": "2026-12-31T09:56:29+00:00"
       }
     },
     {
@@ -412,11 +412,11 @@
         "area": "Joshua Tree National Park",
         "elevation_m": 938.2,
         "dark": 0.968,
-        "score": 13,
-        "cloud": 80,
-        "humidity": 83,
+        "score": 11,
+        "cloud": 83,
+        "humidity": 78,
         "moon_illum": 45,
-        "updated": "2026-12-31T01:29:18+00:00"
+        "updated": "2026-12-31T09:56:29+00:00"
       }
     },
     {
@@ -434,11 +434,11 @@
         "area": "Anza-Borrego Desert State Park",
         "elevation_m": 409.5,
         "dark": 0.953,
-        "score": 0,
-        "cloud": 100,
-        "humidity": 64,
+        "score": 16,
+        "cloud": 76,
+        "humidity": 58,
         "moon_illum": 45,
-        "updated": "2026-12-31T01:29:18+00:00"
+        "updated": "2026-12-31T09:56:29+00:00"
       }
     },
     {
@@ -456,11 +456,11 @@
         "area": "Anza-Borrego Desert State Park",
         "elevation_m": 234.9,
         "dark": 0.934,
-        "score": 0,
-        "cloud": 100,
-        "humidity": 61,
+        "score": 14,
+        "cloud": 79,
+        "humidity": 59,
         "moon_illum": 45,
-        "updated": "2026-12-31T01:29:18+00:00"
+        "updated": "2026-12-31T09:56:29+00:00"
       }
     },
     {
@@ -478,11 +478,11 @@
         "area": "Borrego Springs",
         "elevation_m": 774.9,
         "dark": 0.961,
-        "score": 0,
-        "cloud": 100,
-        "humidity": 74,
+        "score": 10,
+        "cloud": 85,
+        "humidity": 70,
         "moon_illum": 45,
-        "updated": "2026-12-31T01:29:18+00:00"
+        "updated": "2026-12-31T09:56:29+00:00"
       }
     },
     {
@@ -502,9 +502,9 @@
         "dark": 0.828,
         "score": 0,
         "cloud": 100,
-        "humidity": 87,
+        "humidity": 94,
         "moon_illum": 45,
-        "updated": "2026-12-31T01:29:18+00:00"
+        "updated": "2026-12-31T09:56:29+00:00"
       }
     }
   ]
